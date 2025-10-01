@@ -1,1 +1,2 @@
 "hello git" 
+"We can add a newline to the exisiting file" 
